@@ -1,0 +1,73 @@
+{
+  "stagione": "2020-2021",
+  "partite": 365,
+  "eventi": 671246,
+  "ultima": "2021-05-23",
+  "eccezioni": [
+    [
+      "2020-12-05Z",
+      "Spezia Calcio",
+      "SS Lazio"
+    ],
+    [
+      "2020-12-05Z",
+      "Juventus FC",
+      "Torino FC"
+    ],
+    [
+      "2020-12-05Z",
+      "FC Internazionale Milano",
+      "Bologna FC 1909"
+    ],
+    [
+      "2020-12-06Z",
+      "Hellas Verona FC",
+      "Cagliari Calcio"
+    ],
+    [
+      "2020-12-06Z",
+      "Parma Calcio 1913",
+      "Benevento Calcio"
+    ],
+    [
+      "2020-12-06Z",
+      "AS Roma",
+      "US Sassuolo Calcio"
+    ],
+    [
+      "2020-12-06Z",
+      "FC Crotone",
+      "SSC Napoli"
+    ],
+    [
+      "2020-12-06Z",
+      "UC Sampdoria",
+      "AC Milan"
+    ],
+    [
+      "2020-12-07Z",
+      "ACF Fiorentina",
+      "Genoa CFC"
+    ],
+    [
+      "2020-12-11Z",
+      "US Sassuolo Calcio",
+      "Benevento Calcio"
+    ],
+    [
+      "2021-04-03Z",
+      "Genoa CFC",
+      "ACF Fiorentina"
+    ],
+    [
+      "2021-04-03Z",
+      "AC Milan",
+      "UC Sampdoria"
+    ],
+    [
+      "2021-04-03Z",
+      "SSC Napoli",
+      "FC Crotone"
+    ]
+  ]
+}

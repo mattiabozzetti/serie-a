@@ -1,0 +1,13 @@
+{
+  "stagione": "2018-2019",
+  "partite": 379,
+  "eventi": 654293,
+  "ultima": "2019-05-26",
+  "eccezioni": [
+    [
+      "2019-05-12Z",
+      "UC Sampdoria",
+      "Empoli FC"
+    ]
+  ]
+}
