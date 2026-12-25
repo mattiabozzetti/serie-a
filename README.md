@@ -84,3 +84,11 @@ La base iniziale copre 5.058 gare su 5.072 con stato Played dal 2013/14 al 2026/
 Il repository include `app.py`, `analytics.py`, `report.py`, `interattivo.py`, `esporta.py`, `campo.py`, `ranking.py`, `viste.py`, `indicatori.py`, `requirements.txt`, `styles/`, `.streamlit/config.toml`, `data/` e i test. La cartella `data/` contiene i Parquet per stagione e le definizioni delle metriche. Dopo ogni aggiornamento si può registrare una nuova revisione di questa cartella. I file grezzi, i pesi, gli originali e i report esportati sono esclusi da Git. Verificare le condizioni di distribuzione dei dati prima di condividerli.
 
 Per eseguire la versione compatta in un ambiente Python 3.12 con le dipendenze di `requirements.txt` usa `python -m streamlit run app.py`. Include la generazione interattiva V9 con il modello HTML senza dati incorporati e i Parquet di campo. L’aggiornamento dai dati grezzi richiede la cartella completa del Mac.
+
+## Report PDF
+
+In Giocatori, Portieri e Ranking scegli i filtri, premi **Prepara PDF** e poi **Scarica PDF**. Il file A4 conserva il periodo, le unità e i confronti. Quando cambi la selezione rigenera il PDF.
+
+La scheda individuale raccoglie panoramica, mappe principali, vista corrente ed eventuale card portiere. Per includere lo storico seleziona *Storico e partite*. I dettagli dei punti e le definizioni delle metriche sono in appendice. Nel Ranking i leader includono i pari merito. Il confronto aggiunge una tabella con valore, scala e posizione per ogni giocatore.
+
+La stampa usa Playwright e Chrome o Chromium sullo stesso computer dell’app. Sul Mac viene rilevato Google Chrome nella cartella Applicazioni. Su Community Cloud le dipendenze di sistema sono in packages.txt. In alternativa installa il browser con `.venv/bin/python -m playwright install chromium`. Per provare gli export esegui `.venv/bin/python -m tests.pdf_export`.
